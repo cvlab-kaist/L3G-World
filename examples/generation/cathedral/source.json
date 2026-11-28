@@ -1,0 +1,15 @@
+{
+  "scene": "atlas__cathedral_v2",
+  "source_url": "https://www.worldlabs.ai/blog/atlas",
+  "frames": 218,
+  "camera_scale": "calibrated",
+  "trajectory": "Published example camera path at its original frame count",
+  "calibration": {
+    "camera_to_native_scale": 0.9255254864692688,
+    "seed_gaussians": 10240,
+    "image_sha256": "b29f6fb6196b872b7db4129541bb972b5ee7a8ef77070362eadd6a2889d0195d",
+    "cameras_sha256": "fd5767ccea9e1808f13ec1b68bae331dfae798e67329cc4d08276d234e22ebda"
+  },
+  "fps": 48.0,
+  "seed": 100043
+}

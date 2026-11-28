@@ -1,0 +1,15 @@
+{
+  "scene": "atlas__living_room_impasto_v2",
+  "source_url": "https://www.worldlabs.ai/blog/atlas",
+  "frames": 218,
+  "camera_scale": "calibrated",
+  "trajectory": "Published example camera path at its original frame count",
+  "calibration": {
+    "camera_to_native_scale": 0.597499817609787,
+    "seed_gaussians": 10240,
+    "image_sha256": "4b0ca664969b25cb6f7e089e33aa8e9061b09191a06954ce0db9f78a1734b673",
+    "cameras_sha256": "358b1c5f58b913975e0b3804993b1d7d4ab6bf302cae2c8c29cf92a6c6f8967f"
+  },
+  "fps": 48.0,
+  "seed": 100046
+}

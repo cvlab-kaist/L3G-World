@@ -20,3 +20,52 @@ https://www.nvidia.com/en-us/agreements/enterprise-software/nvidia-open-model-li
 This notice does not replace the applicable upstream license agreements.
 Include the applicable full agreements with redistributed model checkpoints
 and retain the original license/copyright notices in redistributed upstream code.
+
+Bundled inference source
+Cosmos runtime snapshot from nvidia-cosmos/cosmos-predict2.5,
+revision a2c298b0a3df3778b973fe65e9e58877b292d8a7.
+See l3g_world/external/cosmos/LICENSE and per-file notices.
+
+L3G-Mem's adaptive spawning, Gaussian refinement, recurrent memory retrieval,
+and latent lifting/rendering are under l3g_world/src/l3g_mem. The feed-forward
+backbone adapter in l3g_world/src/l3g_mem/components/geometry/base.py is adapted from ZipSplat;
+the reused encoders, Gaussian representation, RGB decoder, and generic
+attention/geometry utilities remain under l3g_world/external/gaussian. ZipSplat-derived
+portions retain their Apache-2.0 terms. See l3g_world/external/gaussian/LICENSE and
+per-file notices.
+
+L3G-Gen's memory conditioning, LoRA integration, history retrieval, reference
+RoPE, and text preparation are under l3g_world/src/l3g_gen. The Cosmos backbone
+and its attention/KV-cache utilities remain under l3g_world/external/cosmos.
+
+Shared L3G-World checkpoint loading, video I/O, camera/scale preparation,
+and visualization helpers are under l3g_world/src/util.
+The VAE and attention adapters in that directory call the upstream runtimes;
+the upstream model implementations remain under l3g_world/external.
+The local viewer, trajectory interpolation, and browser assets are under gui.
+
+UCPE/PRoPE source is retained under l3g_world/external/ucpe with its license.
+Wan2.1 VAE source is from the official Wan-Video/Wan2.1 repository.
+See l3g_world/external/wan/WAN_LICENSE and the source copyright notice.
+The bundled Cosmos conditioner retains the unchanged DataType enum needed by
+the DiT. Training/data-loading conditioners and their storage backends are
+excluded from the inference snapshot.
+
+Optional first-image metric depth uses the bundled Depth Anything 3 inference
+runtime (ByteDance, Apache-2.0). See l3g_world/external/depth_anything_3/LICENSE and
+NOTICE. DA3NESTED-GIANT-LARGE-1.1 weights are separately downloaded from
+depth-anything/DA3NESTED-GIANT-LARGE-1.1 and licensed under CC BY-NC 4.0.
+
+Example assets
+The generation example input images and source camera trajectories originate
+from World Labs' Atlas examples: https://www.worldlabs.ai/blog/atlas
+These assets retain their upstream rights; the source link is attribution,
+not a redistribution license.
+
+Reconstruction examples are prepared locally from officially downloaded DL3DV
+data: https://github.com/DL3DV-10K/Dataset
+No DL3DV images, videos, or camera annotations are distributed in this
+repository. Downloaded data is subject to CC BY-NC 4.0 and the DL3DV terms:
+https://github.com/DL3DV-10K/Dataset/blob/main/License.md
+Those terms restrict redistribution to recipients who have accepted them.
+Example assets are not covered by the MIT license for original L3G-World code.

@@ -1,0 +1,15 @@
+{
+  "scene": "atlas__octopus_close_up",
+  "source_url": "https://www.worldlabs.ai/blog/atlas",
+  "frames": 218,
+  "camera_scale": "calibrated",
+  "trajectory": "Published example camera path at its original frame count",
+  "calibration": {
+    "camera_to_native_scale": 0.5903566479682922,
+    "seed_gaussians": 10240,
+    "image_sha256": "50f7a7a4e73699315a0a2f8ffdc2bfc4387df29b2ea1a332a717f65bacce0553",
+    "cameras_sha256": "d4379d2021c18467b475cb30d4704ecf64effe02c784bebe41c5041d753d68a6"
+  },
+  "fps": 48.0,
+  "seed": 100049
+}

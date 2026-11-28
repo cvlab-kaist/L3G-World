@@ -1,0 +1,9 @@
+Depth Anything 3, ByteDance Ltd. and/or its affiliates.
+Source: https://github.com/ByteDance-Seed/Depth-Anything-3
+Upstream snapshot: 3d835ec1a5802d64a8b8b15f817a1ab54809bfe4
+Apache-2.0; see LICENSE and per-file notices.
+The release omits CLI and benchmark entry points. Export/pose-alignment/SH
+helper imports are deferred until needed, so first-image depth inference does
+not require the optional visualization, evaluation or Gaussian-export stack.
+DA3NESTED-GIANT-LARGE-1.1 model weights use CC BY-NC 4.0:
+https://huggingface.co/depth-anything/DA3NESTED-GIANT-LARGE-1.1

@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>L3G-World · Trajectory Editor</title>
+    <link rel="stylesheet" href="/style.css" />
+  </head>
+  <body>
+    <header>
+      <h1>L3G-World</h1>
+      <span>Trajectory editor</span>
+    </header>
+    <main>
+      <section class="panel viewer-panel">
+        <div class="heading">
+          <h2>3D Gaussian memory</h2><span id="count" class="badge"></span>
+        </div>
+        <div id="viewport">
+          <canvas id="view" width="832" height="480" tabindex="0" aria-label="Interactive Gaussian memory"></canvas>
+          <canvas id="overlay" width="832" height="480"></canvas>
+          <div id="message">Initializing memory…</div>
+        </div>
+        <div class="toolbar view-tools">
+          <div class="button-group"><button id="home">Input view</button><button id="overview">Overview</button></div>
+          <label>Move speed <input id="speed" type="number" min="0.01" step="0.05" value="0.25" /></label>
+        </div>
+        <p class="hint navigation-hint">WASD move · Q/E down/up · arrows or drag look · Shift faster</p>
+        <div class="playback">
+          <div class="toolbar">
+            <button id="play" class="primary" aria-pressed="false"><span id="playIcon" aria-hidden="true">▶</span> <span id="playLabel">Play path</span></button>
+            <button id="stop"><span aria-hidden="true">■</span> Stop</button>
+            <output id="frameLabel">Frame 0</output>
+          </div>
+          <input id="time" type="range" min="0" max="0" value="0" aria-label="Trajectory frame" />
+          <p id="summary">Add a keyframe to begin.</p>
+        </div>
+      </section>
+      <aside>
+        <section class="panel input-panel">
+          <h2>Input</h2>
+          <div class="input-pair">
+            <img id="input" alt="Input image" hidden />
+            <label class="prompt-field">Video prompt<textarea id="prompt" rows="3" placeholder="Video prompt"></textarea></label>
+          </div>
+          <div class="toolbar camera-tools">
+            <label>FOV ° <input id="fov" type="number" min="10" max="140" step="1" value="60" /></label>
+            <button id="initialize">Rebuild memory</button>
+          </div>
+          <p id="cameraStatus" class="hint"></p>
+        </section>
+        <section class="panel path-panel">
+          <div class="heading"><h2>Camera path</h2><span id="trajectoryInfo" class="badge"></span></div>
+          <div class="field-grid">
+            <label>Translation scale <span class="number-unit"><input id="scale" type="number" min="0" step="0.5" value="1" /><span>×</span></span></label>
+            <label>Frame gap <input id="frameGap" type="number" min="1" max="8000" step="1" value="80" /></label>
+          </div>
+          <div class="toolbar key-actions">
+            <button id="add" class="primary">+ Add current camera</button>
+            <button id="resetKeys">Reset keyframes</button>
+          </div>
+          <div id="keyframes"></div>
+        </section>
+        <section class="panel export-panel">
+          <button id="save" class="primary" disabled>Save trajectory &amp; inputs</button>
+          <p id="status" role="status"></p>
+          <pre id="command"></pre>
+        </section>
+      </aside>
+    </main>
+    <script src="/renderer.js" defer></script>
+    <script src="/app.js" defer></script>
+  </body>
+</html>

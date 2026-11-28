@@ -8,5 +8,13 @@ __pycache__/
 !.env.example
 *.log
 checkpoints/
+/checkpoints
+/config/
 outputs/
 results/
+/models/
+/inputs/
+/.cache/
+*.egg-info/
+build/
+dist/

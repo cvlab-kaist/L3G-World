@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=75", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "l3g-world"
+version = "0.1.0"
+description = "Online reconstruction and camera-controlled generation with latent 3D Gaussian memory"
+requires-python = ">=3.10,<3.11"
+license = {file = "LICENSE"}
+
+[tool.setuptools.packages.find]
+include = ["l3g_world*"]
+exclude = ["l3g_world.external*"]
+
+[tool.setuptools.package-data]
+l3g_world = ["external/**/*"]
+
+[tool.setuptools.exclude-package-data]
+l3g_world = ["**/__pycache__/*", "**/*.pyc"]
