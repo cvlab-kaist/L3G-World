@@ -1,15 +1,17 @@
 <h1 align="center">L3G-World</h1>
 <h3 align="center">Real-Time Infinite World Generation with Latent 3D Gaussian Memory</h3>
 
+<p align="center"><strong>ICLR 2027</strong></p>
+
 <p align="center">
-  <a href="https://wlsguur.github.io/">Jinhyeok Choi</a><sup>1,*</sup> ·
-  <a href="https://joungbinlee.github.io/">JoungBin Lee</a><sup>1,*</sup> ·
+  <a href="https://wlsguur.github.io/">Jinhyeok Choi</a><sup>1*</sup> ·
+  <a href="https://joungbinlee.github.io/">JoungBin Lee</a><sup>1*</sup> ·
   <a href="https://icetea-cv.github.io/">Jongmin Lee</a><sup>1</sup> ·
   <a href="https://sites.google.com/view/minjeon/home">Minkyeong Jeon</a><sup>1</sup> ·
   <a href="https://rlawldud53.github.io/">Jiyoung Kim</a><sup>1</sup> ·
   <a href="#">Kaeun Han</a><sup>2</sup><br>
-  <a href="https://sites.google.com/view/yoonjintrue/home?authuser=0">Yoonjin Yoon</a><sup>1,3,†</sup> ·
-  <a href="https://cvlab.kaist.ac.kr/members/faculty">Seungryong Kim</a><sup>1,†</sup>
+  <a href="https://sites.google.com/view/yoonjintrue/home?authuser=0">Yoonjin Yoon</a><sup>1,3†</sup> ·
+  <a href="https://cvlab.kaist.ac.kr/members/faculty">Seungryong Kim</a><sup>1†</sup>
 </p>
 
 <p align="center">
@@ -39,6 +41,7 @@ _**Check out our [project page](https://cvlab-kaist.github.io/L3G-World/) for mo
 
 ## 📢 News
 
+- 🎉 Our paper has been accepted to **ICLR 2027**!
 - 🚀 **2026.11.28** - Released L3G-World inference code and checkpoints!
 - 🚀 **2026.10.30** - Released our project page and arXiv paper!
 
@@ -385,14 +388,14 @@ Additional dependency and dataset terms apply; see [NOTICE](NOTICE).
 
 ## 📜 Citation
 
+If you find our work useful, please consider citing:
+
 ```bibtex
-@misc{choi2026l3gworldrealtimeinfiniteworld,
+@inproceedings{choi2027l3gworldrealtimeinfiniteworld,
       title={L3G-World: Real-Time Infinite World Generation with Latent 3D Gaussian Memory},
       author={Jinhyeok Choi and JoungBin Lee and Jongmin Lee and Minkyeong Jeon and Jiyoung Kim and Kaeun Han and Yoonjin Yoon and Seungryong Kim},
-      year={2026},
-      eprint={2610.40614},
-      archivePrefix={arXiv},
-      primaryClass={cs.CV},
+      booktitle={International Conference on Learning Representations (ICLR)},
+      year={2027},
       url={https://arxiv.org/abs/2610.40614},
 }
 ```
