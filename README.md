@@ -1,7 +1,6 @@
-<h1 align="center">L3G-World</h1>
-<h3 align="center">Real-Time Infinite World Generation with Latent 3D Gaussian Memory</h3>
+<h1 align="center">L3G-World: Real-Time Infinite World Generation<br>with Latent 3D Gaussian Memory</h1>
 
-<p align="center"><strong>ICLR 2027</strong></p>
+<h3 align="center">ICLR 2027</h3>
 
 <p align="center">
   <a href="https://wlsguur.github.io/">Jinhyeok Choi</a><sup>1*</sup> ·
@@ -41,7 +40,7 @@ _**Check out our [project page](https://cvlab-kaist.github.io/L3G-World/) for mo
 
 ## 📢 News
 
-- 🎉 Our paper has been accepted to **ICLR 2027**!
+- 🎉 **2026.12.18** - Our paper has been accepted to **ICLR 2027**!
 - 🚀 **2026.11.28** - Released L3G-World inference code and checkpoints!
 - 🚀 **2026.10.30** - Released our project page and arXiv paper!
 
