@@ -6,7 +6,7 @@
   <meta name="theme-color" content="#f7f9f8">
   <title>L3G-World: Real-Time Infinite World Generation with Latent 3D Gaussian Memory</title>
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="style.css?v=20261207-shorter-resource-buttons">
+  <link rel="stylesheet" href="style.css?v=20261219-iclr2027-pill-compact">
   <script src="app.js?v=20261103-teaser-autoplay-overview" defer></script>
   <script src="reconstruction-embed.js" defer></script>
   <script src="memory-ablations.js" defer></script>
@@ -17,6 +17,7 @@
   <section class="hero wrap" id="overview">
     <h1 class="gradient-text">L3G-World</h1>
     <p class="paper-title gradient-text">Real-Time Infinite World Generation<br>with Latent 3D Gaussian Memory</p>
+    <p class="paper-venue">ICLR 2027</p>
     <div class="authors" aria-label="Authors">
       <div class="author-row">
       <a class="author" href="https://wlsguur.github.io/" target="_blank" rel="noopener noreferrer">Jinhyeok Choi<sup>1*</sup></a>
@@ -179,13 +180,11 @@ Existing approaches rely on either temporal context or explicit 3D memory, both 
   <section class="section wrap citation" id="bibtex">
     <div class="section-heading"><h2>Citation</h2></div>
     <p class="citation-intro">If you find our work useful, please consider citing:</p>
-    <div class="bibtex-box"><button class="outline-button copy-bibtex" data-copy-target="bibtex-code">Copy BibTeX</button><pre><code id="bibtex-code">@misc{choi2026l3gworldrealtimeinfiniteworld,
+    <div class="bibtex-box"><button class="outline-button copy-bibtex" data-copy-target="bibtex-code">Copy BibTeX</button><pre><code id="bibtex-code">@inproceedings{choi2027l3gworldrealtimeinfiniteworld,
       title={L3G-World: Real-Time Infinite World Generation with Latent 3D Gaussian Memory},
       author={Jinhyeok Choi and JoungBin Lee and Jongmin Lee and Minkyeong Jeon and Jiyoung Kim and Kaeun Han and Yoonjin Yoon and Seungryong Kim},
-      year={2026},
-      eprint={2610.40614},
-      archivePrefix={arXiv},
-      primaryClass={cs.CV},
+      booktitle={International Conference on Learning Representations (ICLR)},
+      year={2027},
       url={https://arxiv.org/abs/2610.40614},
 }</code></pre></div>
   </section>
@@ -193,13 +192,11 @@ Existing approaches rely on either temporal context or explicit 3D memory, both 
 <footer><div class="wrap footer-inner"><p class="footer-title"><a href="#top"><strong>L3G-World</strong></a>: Real-Time Infinite World Generation with Latent 3D Gaussian Memory</p></div></footer>
 <dialog id="scene-dialog" aria-labelledby="dialog-title"><div class="dialog-header"><div><span class="mini-label" id="dialog-category"></span><h2 id="dialog-title"></h2></div><button class="icon-button" id="close-scene" aria-label="Close scene">✕</button></div><div class="dialog-tools"><label for="variant-select" id="variant-label" hidden>Accepted version <select id="variant-select"></select></label></div><div class="input-strip" id="dialog-inputs"></div><div class="dialog-videos"><div class="video-pane"><span>Generated Video</span><video id="modal-generated" muted playsinline preload="metadata"></video></div><div class="video-pane"><span>3D Memory Update</span><div class="memory-viewport"><video id="modal-memory" muted playsinline preload="metadata"></video></div></div><div class="video-pane"><span>Memory Render · RGB Preview</span><video id="modal-condition" muted playsinline preload="metadata"></video></div></div><div id="modal-growth" class="stage-growth-panel" hidden><figure class="growth-chart"><figcaption class="stage-label">Gaussian primitives (K)</figcaption><canvas id="modal-growth-primitives" class="scene-growth" width="1664" height="720" data-metric="primitives_k" role="img" aria-label="Gaussian primitive growth"></canvas></figure><figure class="growth-chart"><figcaption class="stage-label">3D memory (MiB)</figcaption><canvas id="modal-growth-memory" class="scene-growth" width="1664" height="720" data-metric="memory_mib" role="img" aria-label="3D memory growth"></canvas></figure></div><details class="prompt-details"><summary>Text prompt</summary><p id="modal-prompt"></p></details></dialog>
 <dialog id="figure-dialog"><button class="icon-button" id="close-figure" aria-label="Close figure">✕</button><img id="large-figure" alt="Enlarged paper architecture figure"></dialog>
-<dialog id="bibtex-dialog" aria-labelledby="bibtex-dialog-title"><div class="dialog-header"><h2 id="bibtex-dialog-title">Citation</h2><button class="icon-button" id="close-bibtex" aria-label="Close Citation">✕</button></div><p class="citation-intro">If you find our work useful, please consider citing:</p><div class="bibtex-box"><button class="outline-button copy-bibtex" data-copy-target="bibtex-modal-code">Copy BibTeX</button><pre><code id="bibtex-modal-code">@misc{choi2026l3gworldrealtimeinfiniteworld,
+<dialog id="bibtex-dialog" aria-labelledby="bibtex-dialog-title"><div class="dialog-header"><h2 id="bibtex-dialog-title">Citation</h2><button class="icon-button" id="close-bibtex" aria-label="Close Citation">✕</button></div><p class="citation-intro">If you find our work useful, please consider citing:</p><div class="bibtex-box"><button class="outline-button copy-bibtex" data-copy-target="bibtex-modal-code">Copy BibTeX</button><pre><code id="bibtex-modal-code">@inproceedings{choi2027l3gworldrealtimeinfiniteworld,
       title={L3G-World: Real-Time Infinite World Generation with Latent 3D Gaussian Memory},
       author={Jinhyeok Choi and JoungBin Lee and Jongmin Lee and Minkyeong Jeon and Jiyoung Kim and Kaeun Han and Yoonjin Yoon and Seungryong Kim},
-      year={2026},
-      eprint={2610.40614},
-      archivePrefix={arXiv},
-      primaryClass={cs.CV},
+      booktitle={International Conference on Learning Representations (ICLR)},
+      year={2027},
       url={https://arxiv.org/abs/2610.40614},
 }</code></pre></div></dialog>
 <div class="toast" id="toast" role="status" aria-live="polite"></div>

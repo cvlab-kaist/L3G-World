@@ -272,12 +272,14 @@ td.second-best{text-decoration-line:underline;text-decoration-thickness:1.5px;te
   .hero {
     --hero-title-size: clamp(60px, 8.4vw, 118px); /* L3G-World */
     --hero-subtitle-size: clamp(29px, 2.7vw, 34px); /* Real-Time ... */
+    --hero-venue-size: 20px;                    /* ICLR 2027 */
     --hero-author-size: 16px;                   /* Author names */
     --hero-affiliation-size: 16px;              /* Institution names */
     --hero-note-size: 14px;                     /* Equal contribution, etc. */
     --hero-top-space: 80px;                     /* Above L3G-World */
     --hero-subtitle-gap: 8px;                  /* Title to subtitle */
-    --hero-authors-gap: 26px;                   /* Subtitle to authors */
+    --hero-venue-gap: 16px;                     /* Subtitle to venue */
+    --hero-authors-gap: 26px;                   /* Venue to authors */
     --hero-author-rows-gap: 2px;               /* Between the first and second author rows */
     --hero-affiliations-gap: 12px;              /* Authors to institution names */
     --hero-notes-gap: 2px;                     /* Institutions to the * / dagger notes */
@@ -311,6 +313,20 @@ td.second-best{text-decoration-line:underline;text-decoration-thickness:1.5px;te
     margin-bottom: var(--hero-buttons-bottom);
   }
   .hero .project-teaser { max-width: var(--hero-teaser-width); }
+}
+
+.hero .paper-venue {
+  width: fit-content;
+  margin-top: var(--hero-venue-gap, 14px);
+  margin-inline: auto;
+  padding: 6px 18px;
+  border-radius: 999px;
+  background: var(--gradient);
+  color: #fff;
+  box-shadow: 0 5px 16px #258b9a15;
+  font-size: var(--hero-venue-size, 18px);
+  font-weight: 600;
+  line-height: 1.4;
 }
 
 /* GLOBAL CONTENT WIDTH CONTROLS

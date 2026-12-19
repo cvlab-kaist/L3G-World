@@ -64,12 +64,14 @@ with a 24px subtitle.
 | --- | --- | --- |
 | `--hero-title-size` | `clamp(60px, 8.4vw, 118px)` | L3G-World title |
 | `--hero-subtitle-size` | `clamp(29px, 2.7vw, 34px)` | Real-Time subtitle |
+| `--hero-venue-size` | `20px` | ICLR 2027 label (18px on phones) |
 | `--hero-author-size` | `16px` | Author names |
 | `--hero-affiliation-size` | `16px` | Institution names |
 | `--hero-note-size` | `14px` | Equal-contribution and corresponding-author notes |
 | `--hero-top-space` | `24px` | Space above the title |
 | `--hero-subtitle-gap` | `10px` | Title-to-subtitle gap |
-| `--hero-authors-gap` | `31px` | Subtitle-to-authors gap |
+| `--hero-venue-gap` | `16px` | Subtitle-to-venue gap (14px on phones) |
+| `--hero-authors-gap` | `26px` | Venue-to-authors gap |
 | `--hero-author-rows-gap` | `2px` | Gap between the first and second author rows |
 | `--hero-affiliations-gap` | `12px` | Authors-to-institutions gap |
 | `--hero-notes-gap` | `2px` | Institutions-to-contribution/correspondence-notes gap |
